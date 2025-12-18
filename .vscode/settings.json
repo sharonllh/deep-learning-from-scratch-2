@@ -1,0 +1,23 @@
+{
+    "terminal.integrated.profiles.windows": {
+        "Anaconda Prompt": {
+            "path": "${env:WINDIR}\\System32\\cmd.exe",
+            "args": [
+                "/K",
+                "${env:CONDA_ROOT}\\Scripts\\activate.bat", // Activate base venv
+            ],
+            "icon": "terminal",
+            "overrideName": true
+        },
+        "Anaconda Prompt (DeepLearningFromScratch2)": {
+            "path": "${env:WINDIR}\\System32\\cmd.exe",
+            "args": [
+                "/K",
+                "${env:CONDA_ROOT}\\Scripts\\activate.bat DeepLearningFromScratch2", // Activate DeepLearningFromScratch2 venv
+            ],
+            "icon": "terminal",
+            "overrideName": true
+        }
+    },
+    "terminal.integrated.defaultProfile.windows": "Anaconda Prompt (DeepLearningFromScratch2)", // Default terminal
+}
